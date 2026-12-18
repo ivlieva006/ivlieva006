@@ -93,9 +93,3 @@ on-device language models and cloud data synchronization.
 ![Whisper](https://img.shields.io/badge/Whisper.cpp-AC7BA6?style=flat&logo=openai&logoColor=white)
 ![Qwen3](https://img.shields.io/badge/Qwen3-B76E87?style=flat)
 ![Firestore](https://img.shields.io/badge/Cloud_Firestore-D77D8C?style=flat&logo=firebase&logoColor=white)
-
----
-
-<div align="center">
-  <sub>Moscow, Russia
-</div>
